@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "Home",
+    "topics": "Topics",
+    "tips": "Interview Tips",
+    "addQuestion": "Add Question"
+  },
+  "landing": {
+    "hero": {
+      "title": "Prepare for Your Next Tech Interview",
+      "subtitle": "Join our community-driven platform to explore thousands of technical interview questions, contribute your knowledge, and help fellow developers succeed",
+      "exploreBtn": "Explore Questions",
+      "contributeBtn": "Contribute"
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "step1": {
+        "title": "Browse Topics",
+        "description": "Choose from popular technologies like JavaScript, React, Python, and more"
+      },
+      "step2": {
+        "title": "Study Questions",
+        "description": "Review community-curated interview questions with detailed answers"
+      },
+      "step3": {
+        "title": "Practice & Vote",
+        "description": "Upvote helpful content and contribute your own questions"
+      }
+    },
+    "featured": "Featured Topics"
+  },
+  "topics": {
+    "title": "Tech Topics",
+    "subtitle": "Choose a technology to explore interview questions",
+    "questions": "questions"
+  },
+  "questions": {
+    "title": "Interview Questions",
+    "sortBy": "Sort by",
+    "mostVoted": "Most Voted",
+    "newest": "Newest",
+    "viewDetails": "View Details",
+    "noQuestions": "No questions found"
+  },
+  "questionDetail": {
+    "votes": "votes",
+    "views": "views",
+    "answer": "Answer",
+    "discussion": "Discussion",
+    "addComment": "Add your comment",
+    "submitComment": "Submit Comment",
+    "noComments": "No comments yet. Be the first to discuss!"
+  },
+  "addQuestion": {
+    "title": "Contribute a Question",
+    "subtitle": "Help the community by adding interview questions",
+    "form": {
+      "topic": "Topic",
+      "selectTopic": "Select a topic",
+      "questionTitle": "Question Title",
+      "questionTitlePlaceholder": "e.g., What is closure in JavaScript?",
+      "description": "Description",
+      "descriptionPlaceholder": "Provide context or additional details about the question...",
+      "answer": "Example Answer",
+      "answerPlaceholder": "Provide a comprehensive answer...",
+      "submit": "Submit Question"
+    },
+    "success": "Question submitted successfully!"
+  },
+  "tips": {
+    "title": "Interview Tips",
+    "subtitle": "Expert advice to help you succeed in technical interviews"
+  },
+  "search": {
+    "placeholder": "Search questions..."
+  },
+  "footer": {
+    "tagline": "Empowering developers to ace their interviews",
+    "quickLinks": "Quick Links",
+    "community": "Community",
+    "contribute": "Contribute",
+    "about": "About",
+    "rights": "All rights reserved"
+  }
+}
